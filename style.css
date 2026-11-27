@@ -69,7 +69,7 @@ nav a:hover {
       rgba(20, 35, 27, 0.88),
       rgba(20, 35, 27, 0.35)
     ),
-    url("images/hero.jpg") center/cover;
+    url("hero.jpg") center/cover;
 }
 
 .hero-content {
